@@ -1,0 +1,62 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite / Build
+dist/
+build/
+.out/
+.vite/
+
+# Production
+/*.env
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Coverage
+coverage/
+
+# Misc
+*.tgz
+*.seed
+pids/
+*.pid
+
+# Database files
+*.sqlite
+*.sqlite3
+
+# Sequelize log
+sequelize.log
+
+# Ignore node_modules in any subfolder (front/back)
+**/node_modules/
+
+# Ignore build artifacts from common tools
+dist/
+build/
+
+# Mac metadata
+.AppleDouble
+.LSOverride
+
+# End of .gitignore
